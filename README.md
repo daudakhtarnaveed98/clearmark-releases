@@ -103,4 +103,6 @@ Open an issue in the [Issues](https://github.com/daudakhtarnaveed98/clearmark-re
 
 ## License
 
-Clearmark is proprietary software: free to download and use, but not open source. Copyright (c) 2026 the Clearmark authors. All rights reserved.
+Clearmark is proprietary software: free to download and use, but not open source. Copyright (c) 2026 the Clearmark authors. All rights reserved. Copying, modifying, redistributing and reverse engineering are not permitted.
+
+Clearmark includes open-source components under their own licenses. Their notices are installed with the app, in `THIRD_PARTY_NOTICES.md`.
