@@ -24,7 +24,7 @@ Clearmark is currently available for **64-bit Linux (x86_64)**. Windows and macO
 | `Clearmark_<version>_amd64.deb` | Ubuntu, Debian, Linux Mint, Pop!_OS | Yes (asks for your password) |
 | `Clearmark-<version>-1.x86_64.rpm` | Fedora, RHEL, openSUSE | Yes (asks for your password) |
 
-**Requirements:** glibc 2.34 or newer and WebKitGTK 4.1. That covers Ubuntu 22.04 or newer (and Linux Mint 21, Pop!_OS 22.04), Debian 12 or newer, Fedora 36 or newer, and most other distributions from 2022 on. The `.deb` and `.rpm` packages install WebKitGTK for you. To see your glibc version, run `ldd --version`. (Clearmark 1.0.0 needed glibc 2.39, so Ubuntu 24.04 or newer.)
+**Requirements:** glibc 2.34 or newer and WebKitGTK 4.1. That covers Ubuntu 22.04 or newer (and Linux Mint 21, Pop!_OS 22.04), Debian 12 or newer, Fedora 36 or newer, and most other distributions from 2022 on. The `.deb` and `.rpm` packages install WebKitGTK for you. To see your glibc version, run `ldd --version`.
 
 ## Install
 
@@ -70,8 +70,9 @@ Clearmark 1.0.0 is the first version that updates itself. If you have an earlier
 Each installer has a matching `.sig` file: a [minisign](https://jedisct1.github.io/minisign/) signature, base64-encoded. To check a file yourself, install `minisign` and run:
 
 ```bash
-base64 -d Clearmark_1.0.0_amd64.deb.sig > Clearmark_1.0.0_amd64.deb.minisig
-minisign -Vm Clearmark_1.0.0_amd64.deb -x Clearmark_1.0.0_amd64.deb.minisig \
+FILE=Clearmark_1.0.3_amd64.deb   # the file you downloaded
+base64 -d "$FILE.sig" > "$FILE.minisig"
+minisign -Vm "$FILE" -x "$FILE.minisig" \
   -P RWQL2Ji3auyWe68IHN03tvDljgb29FoRlTF4lvG29rWRPGwEwfu9ZmXR
 ```
 
