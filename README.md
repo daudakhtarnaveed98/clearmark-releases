@@ -24,7 +24,7 @@ Clearmark is currently available for **64-bit Linux (x86_64)**. Windows and macO
 | `Clearmark_<version>_amd64.deb` | Ubuntu, Debian, Linux Mint, Pop!_OS | Yes (asks for your password) |
 | `Clearmark-<version>-1.x86_64.rpm` | Fedora, RHEL, openSUSE | Yes (asks for your password) |
 
-**Requirements:** glibc 2.34 or newer and WebKitGTK 4.1. That covers Ubuntu 22.04 or newer (and Linux Mint 21, Pop!_OS 22.04), Debian 12 or newer, Fedora 36 or newer, and most other distributions from 2022 on. The `.deb` and `.rpm` packages install WebKitGTK for you. To see your glibc version, run `ldd --version`.
+**Requirements:** glibc 2.34 or newer and WebKitGTK 4.1. That covers Ubuntu 22.04 or newer (and Linux Mint 21, Pop!_OS 22.04), Debian 12 or newer, Fedora 37 or newer (the first with WebKitGTK 4.1), and most other distributions from 2022 on. The `.deb` and `.rpm` packages install WebKitGTK for you. To see your glibc version, run `ldd --version`.
 
 ## Install
 
