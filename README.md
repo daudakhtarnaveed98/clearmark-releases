@@ -5,7 +5,8 @@ A calm, fast Markdown reader and editor for the desktop.
 **[⬇ Download the latest release](https://github.com/daudakhtarnaveed98/clearmark-releases/releases/latest)**
 
 - Read Markdown with clean typography, syntax-highlighted code, LaTeX math and Mermaid diagrams
-- Edit in Reader, Split or Source view; save straight back to the file on disk
+- Edit in Live, Reader, Split or Source view; save straight back to the file on disk
+- Works with Obsidian vaults: `[[links]]`, embedded notes, images and PDFs, callouts, properties, linked mentions, and canvas boards (view only)
 - Light, Sepia, Dark, Graphite and Black themes; Sans or Serif text; adjustable size and width
 - Export to PDF, HTML or Markdown, or print
 - Private by default: images from other servers can be blocked, and documents never leave your computer
@@ -105,5 +106,7 @@ Open an issue in the [Issues](https://github.com/daudakhtarnaveed98/clearmark-re
 ## License
 
 Clearmark is proprietary software: free to download and use, but not open source. Copyright (c) 2026 the Clearmark authors. All rights reserved. Copying, modifying, redistributing and reverse engineering are not permitted.
+
+Clearmark is an independent app. It is not affiliated with, endorsed by, or sponsored by Obsidian. "Obsidian" is a trademark of its owner and is used here only to describe file compatibility.
 
 Clearmark includes open-source components under their own licenses. Their notices are installed with the app, in `THIRD_PARTY_NOTICES.md`.
